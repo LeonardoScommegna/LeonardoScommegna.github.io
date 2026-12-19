@@ -8,7 +8,7 @@ venue: 'Conference on System and Service Quality,  (QualITA)'
 paper-id: "QualITA-2026"
 pdf: "/papers/QualITA-2026.pdf"
 doi: "https://doi.org/10.1145/3777911.3800627"
-slides: "/talks/talk-QualITA-2026.pdf"
+slides: "/talks/talk-qualITA-2026.pdf"
 github: ""
 zenodo: ""
 abstract: ' In workflows with stochastic durations, the end-to-end (E2E) response time distribution is jointly determined by several factors, including the workflow topology, the response time distribution of elementary services, and their sensitivity to resource scaling. This complexity is further exacerbated when workflows are deployed on microservices architectures, where additional factors related to the orchestration infrastructure may affect the E2E response time.
